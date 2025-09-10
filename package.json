@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "react-scroll": "^1.9.3"
+  },
+  "devDependencies": {
+    "eslint-config-react-app": "^7.0.1"
+  }
+}
